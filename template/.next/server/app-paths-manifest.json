@@ -1,0 +1,8 @@
+{
+  "/api/legacy/route": "app/api/legacy/route.js",
+  "/page": "app/page.js",
+  "/sources/page": "app/sources/page.js",
+  "/sources/[id]/page": "app/sources/[id]/page.js",
+  "/api/legacy/[id]/route": "app/api/legacy/[id]/route.js",
+  "/api/legacy/[id]/summary/route": "app/api/legacy/[id]/summary/route.js"
+}

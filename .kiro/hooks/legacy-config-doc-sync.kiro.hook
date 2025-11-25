@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "name": "Legacy config doc sync",
+  "description": "When any file in template/configs/legacy-sources or apps/**/configs changes, read the configs and adapters and automatically update or regenerate a MIGRATION_NOTES.md file in the repo root summarizing which legacy sources exist, their types, paths, newly added sources, and any breaking changes in schemas. Keep the notes concise and in a table form.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "template/configs/**/*",
+      "apps/**/configs/**/*"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A configuration file in the legacy sources area has been modified. Please:\n\n1. Read all config files in template/configs/legacy-sources/ and apps/**/configs/ to inventory all legacy sources\n2. Identify which legacy sources exist, noting their:\n   - ID and name\n   - Type (csv, fixedWidth, xml, json)\n   - Path to data files\n3. Compare with the existing MIGRATION_NOTES.md (if it exists) to detect:\n   - Newly added sources\n   - Modified schemas or breaking changes\n   - Removed sources\n4. Update or create MIGRATION_NOTES.md in the repo root with:\n   - A concise table summarizing all legacy sources\n   - A section highlighting recent changes (new sources, breaking changes)\n   - Keep formatting clean and scannable\n\nUse a table format like:\n| Source ID | Type | Path | Schema Fields | Notes |\n|-----------|------|------|---------------|-------|\n\nFocus on actionable migration information for developers."
+  }
+}

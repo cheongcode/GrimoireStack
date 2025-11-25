@@ -1,0 +1,26 @@
+{
+  "name": "grimoirestack",
+  "version": "0.1.0",
+  "private": true,
+  "workspaces": [
+    "template",
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace=template",
+    "dev:haunted": "npm run dev --workspace=@grimoirestack/haunted-mainframe",
+    "dev:zombie": "npm run dev --workspace=@grimoirestack/zombie-cms",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "14.0.0",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0"
+  }
+}

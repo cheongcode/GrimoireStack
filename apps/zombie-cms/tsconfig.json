@@ -1,0 +1,9 @@
+{
+  "extends": "../../template/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"]
+    }
+  }
+}

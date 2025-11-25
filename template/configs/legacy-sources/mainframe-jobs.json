@@ -1,0 +1,36 @@
+{
+  "id": "mainframe-jobs",
+  "type": "csv",
+  "path": "../../apps/haunted-mainframe/data/mainframe-jobs.csv",
+  "schema": [
+    {
+      "name": "job_id",
+      "type": "string",
+      "description": "Unique job identifier from the haunted mainframe"
+    },
+    {
+      "name": "timestamp",
+      "type": "date",
+      "description": "Job execution timestamp from beyond"
+    },
+    {
+      "name": "status",
+      "type": "string",
+      "description": "Job completion status (SUCCESS, FAILED, RUNNING, ABORTED)"
+    },
+    {
+      "name": "duration_ms",
+      "type": "number",
+      "description": "Job runtime in milliseconds"
+    },
+    {
+      "name": "user",
+      "type": "string",
+      "description": "Spectral user who submitted the job"
+    }
+  ],
+  "options": {
+    "delimiter": ",",
+    "encoding": "utf-8"
+  }
+}

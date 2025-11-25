@@ -1,0 +1,17 @@
+{
+  "enabled": true,
+  "name": "Template test & type-check",
+  "description": "When files in the /template/backend or /template/frontend directories are edited or saved, run the relevant TypeScript checks and unit tests. If tests fail, summarize the failures in a short message and suggest minimal fixes. Use the existing steering and #spec grimoirestack-core context to keep code consistent.",
+  "version": "1",
+  "when": {
+    "type": "fileEdited",
+    "patterns": [
+      "template/backend/**/*",
+      "template/frontend/**/*"
+    ]
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "A file in the template directory has been edited: {{filePath}}\n\nPlease perform the following checks:\n1. Run TypeScript type-checking on the affected file and related modules\n2. Run relevant unit tests (Jest/Vitest) for the changed code\n3. If any tests or type checks fail, summarize the failures concisely\n4. Suggest minimal fixes that maintain consistency with the existing steering docs and grimoirestack-core specs\n\nKeep all suggestions aligned with the project's TypeScript standards, testing conventions, and architectural patterns defined in the steering documentation."
+  }
+}

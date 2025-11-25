@@ -1,0 +1,36 @@
+{
+  "id": "mainframe-errors",
+  "type": "csv",
+  "path": "../../apps/haunted-mainframe/data/mainframe-errors.csv",
+  "schema": [
+    {
+      "name": "timestamp",
+      "type": "date",
+      "description": "Error occurrence timestamp"
+    },
+    {
+      "name": "error_code",
+      "type": "string",
+      "description": "Haunted system error code"
+    },
+    {
+      "name": "severity",
+      "type": "string",
+      "description": "Error severity level (CRITICAL, ERROR, WARNING)"
+    },
+    {
+      "name": "message",
+      "type": "string",
+      "description": "Spooky error description"
+    },
+    {
+      "name": "job_id",
+      "type": "string",
+      "description": "Related job identifier"
+    }
+  ],
+  "options": {
+    "delimiter": ",",
+    "encoding": "utf-8"
+  }
+}

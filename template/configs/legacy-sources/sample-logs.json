@@ -1,0 +1,31 @@
+{
+  "id": "sample-logs",
+  "type": "csv",
+  "path": "sample-logs.csv",
+  "schema": [
+    {
+      "name": "timestamp",
+      "type": "date",
+      "description": "Log entry timestamp"
+    },
+    {
+      "name": "level",
+      "type": "string",
+      "description": "Log level"
+    },
+    {
+      "name": "message",
+      "type": "string",
+      "description": "Log message"
+    },
+    {
+      "name": "user_id",
+      "type": "number",
+      "description": "User ID"
+    }
+  ],
+  "options": {
+    "delimiter": ",",
+    "encoding": "utf-8"
+  }
+}

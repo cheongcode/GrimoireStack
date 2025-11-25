@@ -1,0 +1,8 @@
+timestamp,level,message,user_id
+2024-01-15T10:30:00Z,INFO,User login successful,1001
+2024-01-15T10:31:22Z,WARN,High memory usage detected,1002
+2024-01-15T10:32:45Z,ERROR,Database connection failed,1003
+2024-01-15T10:33:10Z,INFO,Backup completed,1001
+2024-01-15T10:34:55Z,DEBUG,Cache cleared,1004
+2024-01-15T10:35:30Z,ERROR,API timeout,1002
+2024-01-15T10:36:12Z,INFO,User logout,1001

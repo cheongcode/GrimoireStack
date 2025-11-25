@@ -1,0 +1,13 @@
+{
+  "enabled": true,
+  "name": "Skeleton audit",
+  "description": "When manually triggered, review the /template folder and both apps under /apps. Using #spec grimoirestack-core plus any app-specific specs, generate a short report: Confirm that apps correctly reuse the template components and parsers, highlight any duplicated logic that should move into /template/libs, and suggest Kiro tasks to clean up reuse and reduce duplication.",
+  "version": "1",
+  "when": {
+    "type": "userTriggered"
+  },
+  "then": {
+    "type": "askAgent",
+    "prompt": "Review the /template folder and both apps under /apps (haunted-mainframe and zombie-cms). Using #spec grimoirestack-core plus any app-specific specs, generate a short audit report that:\n\n1. Confirms that apps correctly reuse the template components and parsers\n2. Highlights any duplicated logic that should move into /template/libs\n3. Suggests specific Kiro tasks to clean up reuse and reduce duplication\n\nFocus on identifying:\n- Components or parsers that are duplicated across apps instead of being imported from /template\n- Logic that exists in multiple apps that could be centralized\n- Opportunities to improve the template's reusability\n- Concrete refactoring tasks with file paths and descriptions"
+  }
+}

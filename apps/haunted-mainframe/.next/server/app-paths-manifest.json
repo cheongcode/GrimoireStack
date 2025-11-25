@@ -1,1 +1,5 @@
-{}
+{
+  "/api/legacy/mainframe-jobs/route": "app/api/legacy/mainframe-jobs/route.js",
+  "/api/legacy/mainframe-errors/route": "app/api/legacy/mainframe-errors/route.js",
+  "/page": "app/page.js"
+}
